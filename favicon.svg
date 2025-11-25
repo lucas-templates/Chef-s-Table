@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Chef's Knife Blade -->
+  <path d="M 20 30 L 20 70 L 75 50 Z" fill="#D4AF37" stroke="#1A1A1A" stroke-width="1"/>
+  <!-- Knife Handle -->
+  <rect x="75" y="45" width="15" height="10" rx="2" fill="#7CB518"/>
+  <!-- Handle Detail -->
+  <rect x="77" y="47" width="11" height="6" rx="1" fill="#1A1A1A" opacity="0.3"/>
+  <!-- Blade Edge Highlight -->
+  <path d="M 20 30 L 20 70 L 25 50 Z" fill="#FF4430" opacity="0.3"/>
+</svg>
+
